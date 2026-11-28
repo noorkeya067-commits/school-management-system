@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Management System | Mahamed Ibrahim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><strong>EduManage</strong><small>School Portal</small></div></div>
+    <nav>
+      <button class="nav-link active" data-page="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav-link" data-page="students">♙ <span>Students</span></button>
+      <button class="nav-link" data-page="teachers">♧ <span>Teachers</span></button>
+      <button class="nav-link" data-page="attendance">✓ <span>Attendance</span></button>
+      <button class="nav-link" data-page="classes">▤ <span>Classes</span></button>
+      <button class="nav-link" data-page="fees">▣ <span>Fees</span></button>
+      <button class="nav-link" data-page="results">★ <span>Results</span></button>
+    </nav>
+    <div class="sidebar-footer"><div class="avatar">MI</div><div><strong>Mahamed Ibrahim</strong><small>Project Administrator</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <div><p class="eyebrow">SCHOOL ADMINISTRATION</p><h1 id="pageTitle">Dashboard</h1></div>
+      <div class="top-actions"><span class="today" id="today"></span><span class="avatar">MI</span></div>
+    </header>
+    <section id="app" class="content"></section>
+    <footer>© <span id="year"></span> EduManage · School Management System · Developed by Mahamed Ibrahim</footer>
+  </main>
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><h2 id="modalTitle">Add record</h2><form id="recordForm"></form></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
